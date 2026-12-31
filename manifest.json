@@ -1,0 +1,10 @@
+{
+  "name": "个人空间 · Private Life OS",
+  "short_name": "个人空间",
+  "description": "一个属于自己的私人生活管理中心",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101827",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
